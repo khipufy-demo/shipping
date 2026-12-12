@@ -1,0 +1,12 @@
+shipping
+
+This repository is a modified copy of part of the OpenTelemetry Demo (Astronomy Shop),
+Copyright The OpenTelemetry Authors, licensed under the Apache License, Version 2.0.
+Source: https://github.com/open-telemetry/opentelemetry-demo at commit ac5145a
+
+Changes made for the Khipufy demo:
+- The folder was split into its own repository and its files moved to the root.
+- Author names and emails were replaced with pseudonyms. Bots were left as they are.
+- Commit messages were reduced to their first line.
+
+Not affiliated with or endorsed by the OpenTelemetry project.
